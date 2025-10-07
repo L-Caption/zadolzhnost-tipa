@@ -1,0 +1,7 @@
+C:\Users\USER\source\repos\DEBTS1_Introduce-in-prog\DEBTS1_Introduce-in-prog\bin\Debug\DEBTS1_Introduce-in-prog.exe.config
+C:\Users\USER\source\repos\DEBTS1_Introduce-in-prog\DEBTS1_Introduce-in-prog\bin\Debug\DEBTS1_Introduce-in-prog.exe
+C:\Users\USER\source\repos\DEBTS1_Introduce-in-prog\DEBTS1_Introduce-in-prog\bin\Debug\DEBTS1_Introduce-in-prog.pdb
+C:\Users\USER\source\repos\DEBTS1_Introduce-in-prog\DEBTS1_Introduce-in-prog\obj\Debug\DEBTS1_Introduce-in-prog.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\DEBTS1_Introduce-in-prog\DEBTS1_Introduce-in-prog\obj\Debug\DEBTS1_Introduce-in-prog.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\DEBTS1_Introduce-in-prog\DEBTS1_Introduce-in-prog\obj\Debug\DEBTS1_Introduce-in-prog.exe
+C:\Users\USER\source\repos\DEBTS1_Introduce-in-prog\DEBTS1_Introduce-in-prog\obj\Debug\DEBTS1_Introduce-in-prog.pdb

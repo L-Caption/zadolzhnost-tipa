@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\DEBTS1_Introduce-in-prog\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34308537-0FF2-4ED7-8810-C44AACD9B698}|DEBTS1_Introduce-in-prog\\DEBTS1_Introduce-in-prog.csproj|c:\\users\\user\\source\\repos\\debts1_introduce-in-prog\\debts1_introduce-in-prog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34308537-0FF2-4ED7-8810-C44AACD9B698}|DEBTS1_Introduce-in-prog\\DEBTS1_Introduce-in-prog.csproj|solutionrelative:debts1_introduce-in-prog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\DEBTS1_Introduce-in-prog\\DEBTS1_Introduce-in-prog\\Program.cs",
+              "RelativeDocumentMoniker": "DEBTS1_Introduce-in-prog\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\DEBTS1_Introduce-in-prog\\DEBTS1_Introduce-in-prog\\Program.cs",
+              "RelativeToolTip": "DEBTS1_Introduce-in-prog\\Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAgwD4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T07:28:16.507Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
