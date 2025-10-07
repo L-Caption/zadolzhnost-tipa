@@ -1,0 +1,1 @@
+# zadolzhnost-tipa
